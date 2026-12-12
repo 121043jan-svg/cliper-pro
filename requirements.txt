@@ -1,4 +1,3 @@
-fastapi
-uvicorn
+streamlit
 yt-dlp
 openai-whisper
