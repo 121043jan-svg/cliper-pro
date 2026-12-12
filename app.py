@@ -1,5 +1,5 @@
 import streamlit as st
-from pytube import YouTube
+from pytubefix import YouTube
 import subprocess, os, glob
 
 st.set_page_config(page_title="Cliper Pro", page_icon="✂️")
@@ -19,7 +19,7 @@ if st.button("Buat Klip ✨"):
             if os.path.exists("video.mp4"):
                 os.remove("video.mp4")
 
-            # 1. Download pake pytube
+            # 1. Download pake pytubefix
             yt = YouTube(link)
             judul_asli = yt.title
             stream = yt.streams.filter(progressive=True, file_extension="mp4").order_by("resolution").desc().first()
